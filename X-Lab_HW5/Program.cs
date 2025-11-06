@@ -21,7 +21,7 @@ public class AttackMonster : IDamageable<Monster>
     {
         Monster.Health -= 20;
         
-        Console.WriteLine("Gost have " + Monster.Health + " health");
+        Console.WriteLine("Attack Monster have " + Monster.Health + " health");
     }
 }
 
